@@ -1,0 +1,1 @@
+![](https://i2-prod.dailyrecord.co.uk/incoming/article9199086.ece/ALTERNATES/s810/JS101543484.jpg)
